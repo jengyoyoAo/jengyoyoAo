@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=wave&color=0:101827,55:172554,100:164e63&height=130&section=header&text=CHENG-YOU%20CHENG&fontSize=32&fontColor=e6f1ff&fontAlignY=48&desc=%E9%84%AD%E4%B8%9E%E4%BD%91%20%C2%B7%20MATHEMATICS%20%E2%80%94%20OPTIMIZATION%20%E2%80%94%20AI&descSize=12&descAlignY=76" width="100%" alt="Cheng-You Cheng — Mathematics, Optimization, and AI" />
+  <img src="https://capsule-render.vercel.app/api?type=wave&color=0:101827,55:172554,100:164e63&height=130&section=header&text=YORATH%20CHENG&fontSize=32&fontColor=e6f1ff&fontAlignY=48&desc=%E9%84%AD%E4%B8%9E%E4%BD%91%20%C2%B7%20MATHEMATICS%20%E2%80%94%20OPTIMIZATION%20%E2%80%94%20AI&descSize=12&descAlignY=76" width="100%" alt="Yorath Cheng — Mathematics, Optimization, and AI" />
 
 </div>
 
